@@ -1,0 +1,1 @@
+Opine is a data-driven Python project, which "learns" public opinion and compares it to mainstream media output. 
